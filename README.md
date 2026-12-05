@@ -48,7 +48,7 @@ If you see a package or project here that is no longer maintained or is not a go
 * [bamenn](https://github.com/noppikinatta/bamenn) - Simple scene library for Ebitengine.
 * [stagehand](https://github.com/joelschutz/stagehand) - The only scene manager you will ever need for Ebitengine.
 * [routine](https://github.com/SolarLune/routine) - A package for running routines.
-* [mipix](https://github.com/tinne26/mipix) - A pixel art aware layout and camera managment.
+* [mipix](https://github.com/tinne26/mipix) - A pixel art aware layout and camera management.
 * [egriden](https://github.com/greenthepear/egriden) - Framework for creating grid-based games and more.
 * [pi](https://github.com/elgopher/pi) - Game engine for creating retro games for modern computers. Inspired by Pico-8 and powered by Ebitengine.
 * [ebiten_extended](https://github.com/LuigiVanacore/ebiten_extended) - A 2D Godot-inspired framework for Ebiten written in Go. It provides a scene graph, layers, camera, sprites, animations, collision detection, input handling, and resource management so you can focus on game logic.
@@ -186,7 +186,7 @@ If you see a package or project here that is no longer maintained or is not a go
 * [aaaaxy](https://github.com/divVerent/aaaaxy) - A nonlinear 2D puzzle platformer taking place in non-Euclidean geometry.
 * [assemblox](https://github.com/quasilyte/gmtk2023) - A 2D real-time strategy game made for a GMTK2023 game jam.
 * [bindless](https://github.com/tinne26/bindless) - Puzzles in a magnetic world for Ebitengine's first game jam (2022).
-* [escort-mission](https://github.com/sinisterstuf/escort-mission) - Follow a dog through a post-apocalytpic wasteland full of zombies.
+* [escort-mission](https://github.com/sinisterstuf/escort-mission) - Follow a dog through a post-apocalyptic wasteland full of zombies.
 * [mag](https://github.com/kettek/ebijam22) - Defend the embryonic core from the onslaught of magnetic robottos.
 * [decipherism-game](https://github.com/quasilyte/decipherism-game) - A puzzle game where you solve the encoding machine ciphers.
 * [roboden-game](https://github.com/quasilyte/roboden-game) - An indirect control real-time strategy game about robot colonies.
@@ -233,6 +233,7 @@ If you see a package or project here that is no longer maintained or is not a go
 * [zengo](https://github.com/nbnds/zengo) - Meditative tile-arranging puzzle
 * [tnk9x](https://github.com/shpaker/tnk9x) - A remake of the classic arcade game Battle City (NES, 1985).
 * [aram-emu](https://github.com/mirusu400/aram-emu) - An emulator for Korean feature-phone software, the small games and apps that ran on 2000s WIPI handsets.
+* [go, please](https://github.com/goplease-game/client) - A turn-based, hex-grid tactical PvP game with deterministic gameplay.
 
 ### Demoscenes
 
@@ -269,4 +270,4 @@ If you see a package or project here that is no longer maintained or is not a go
 
 * [tps-vs-fps](https://github.com/tinne26/tps-vs-fps) - Detailed explanation of how fps and tps work in Ebitengine.
 * [kage-desk](https://github.com/tinne26/kage-desk) - Gentle introduction to the Kage shading language.
-* [how-rendering-works](https://docs.google.com/document/d/1m60UWG9LFWgpO1vQaf5cUPx3MIsyRGklbOkT2mPxoAo/edit?pli=1#heading=h.rvlaezb31cye) - How Ebitengine achieves efficent rendering with its simple Image API.
+* [how-rendering-works](https://docs.google.com/document/d/1m60UWG9LFWgpO1vQaf5cUPx3MIsyRGklbOkT2mPxoAo/edit?pli=1#heading=h.rvlaezb31cye) - How Ebitengine achieves efficient rendering with its simple Image API.
