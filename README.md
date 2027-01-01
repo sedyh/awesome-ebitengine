@@ -234,6 +234,7 @@ If you see a package or project here that is no longer maintained or is not a go
 * [tnk9x](https://github.com/shpaker/tnk9x) - A remake of the classic arcade game Battle City (NES, 1985).
 * [aram-emu](https://github.com/mirusu400/aram-emu) - An emulator for Korean feature-phone software, the small games and apps that ran on 2000s WIPI handsets.
 * [go, please](https://github.com/goplease-game/client) - A turn-based, hex-grid tactical PvP game with deterministic gameplay.
+* [battle-city](https://github.com/vgartg/battle-city) - A Battle City (NES, 1985) remake with 50 stages, two-player mode, survival and a stage editor.
 
 ### Demoscenes
 
